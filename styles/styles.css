@@ -190,3 +190,43 @@ footer {
     border-top: 2px solid #1d3557;
     text-align: center;
 }
+
+/* Main content */
+main {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+/* Main image */
+main img {
+    width: 150px;
+    height: auto;
+}
+
+/* Aside section */
+aside {
+    width: 300px;
+    margin: 20px auto;
+    border: 2px solid #1d3557;
+    padding: 15px;
+    background-color: #f1faee;
+    color: #1d3557;
+}
+
+/* Aside image */
+aside img {
+    width: 200px;
+    height: auto;
+}
+
+/* Paragraph */
+p {
+    padding: 0;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    border-top: 2px solid #1d3557;
+    text-align: center;
+}
